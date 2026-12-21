@@ -14,7 +14,7 @@ foreach ($item in $items) {
     Copy-Item -Path $item.FullName -Destination $desk -Recurse -Force
 }
 
-# copy (no sync) para no borrar archivos que agregues a mano en Drive
-& $rc copy $repo 'gdrive-second:curriculums' --config $cfg --exclude '~$*'
+# sync para que Drive espeje exactamente la carpeta del repo
+& $rc sync $repo 'gdrive-second:curriculums' --config $cfg --exclude '~$*'
 
 Write-Output 'OK: repo -> escritorio -> Google Drive'

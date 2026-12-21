@@ -34,6 +34,10 @@ Luego sincronizar:
 & '.\sincronizar-curriculums.ps1'
 ```
 
+El escritorio se copia tal cual; Drive usa `rclone sync` y por lo tanto
+refleja exactamente la carpeta del repo: si reordenás o borrás archivos, los
+viejos desaparecen del respaldo. No agregues archivos a mano en Drive.
+
 ## Respaldos
 
 | Ubicación | Ruta |
