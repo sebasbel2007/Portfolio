@@ -17,7 +17,7 @@ Título: Técnico en Programación
 Escuela: Escuela de Educación Secundaria Técnica N 5 (E.E.S.T. N 5), Berazategui,
 Provincia de Buenos Aires
 Estado: Egresado abanderado con el mejor promedio
-Promedio general: 9.17
+Distincion: mejor promedio
 Orientación según membrete institucional: Informática y Construcciones
 Certificado: Prácticas profesionalizantes de 200 horas de duración, correspondiente
 a la tecnicatura en Técnico en Programación.
@@ -30,7 +30,6 @@ corregir errores, documentar sus desarrollos y adaptar los programas a nuevas
 necesidades. Está preparado para trabajar en equipos de desarrollo de software en
 proyectos tecnológicos y desempeñarse en empresas, instituciones o emprendimientos
 propios vinculados al desarrollo de sistemas y aplicaciones."
-Nota: el original dice "plantificar soluciones"; se normaliza a "planificar".
 
 4. SOPORTE IT Y MANTENIMIENTO (perfil que solicita Sanatorio Modelo)
 - Mantenimiento preventivo y correctivo de equipos informáticos y componentes.
@@ -95,7 +94,7 @@ troubleshooting, hardware, software installation, database, PHP, MySQL, Python,
 JavaScript, Node.js, Git, REST API, customer service, teamwork.
 
 10. FUENTES DE LOS DATOS
-CV_Sebastian_Beltran_2026.pdf (contacto, experiencia, promedio 9.17 y abanderado),
+CV_Sebastian_Beltran_2026.pdf (contacto, experiencia, mejor promedio y abanderado),
 diploma.jpeg (título de Técnico en Programación), certificado.jpeg (200 horas y
 capacidades), aa.txt (enfoque y habilidades), links.txt y README.md (proyectos),
 index.html (LinkedIn y WhatsApp).

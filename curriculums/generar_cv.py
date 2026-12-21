@@ -37,7 +37,7 @@ Titulo: Tecnico en Programacion
 Escuela: Escuela de Educacion Secundaria Tecnica N 5 (E.E.S.T. N 5), Berazategui,
 Provincia de Buenos Aires
 Estado: Egresado abanderado con el mejor promedio
-Promedio general: 9.17
+Distincion: mejor promedio
 Orientacion segun membrete institucional: Informatica y Construcciones
 Certificado: Practicas profesionalizantes de 200 horas de duracion, correspondiente
 a la tecnicatura en Tecnico en Programacion.
@@ -50,7 +50,6 @@ corregir errores, documentar sus desarrollos y adaptar los programas a nuevas
 necesidades. Esta preparado para trabajar en equipos de desarrollo de software en
 proyectos tecnologicos y desempenarse en empresas, instituciones o emprendimientos
 propios vinculados al desarrollo de sistemas y aplicaciones."
-Nota: el original dice "plantificar soluciones"; se normaliza a "planificar".
 
 4. SOPORTE IT Y MANTENIMIENTO (perfil que solicita Sanatorio Modelo)
 - Mantenimiento preventivo y correctivo de equipos informaticos y componentes.
@@ -115,7 +114,7 @@ troubleshooting, hardware, software installation, database, PHP, MySQL, Python,
 JavaScript, Node.js, Git, REST API, customer service, teamwork.
 
 10. FUENTES DE LOS DATOS
-CV_Sebastian_Beltran_2026.pdf (contacto, experiencia, promedio 9.17 y abanderado),
+CV_Sebastian_Beltran_2026.pdf (contacto, experiencia, mejor promedio y abanderado),
 diploma.jpeg (titulo de Tecnico en Programacion), certificado.jpeg (200 horas y
 capacidades), aa.txt (enfoque y habilidades), links.txt y README.md (proyectos),
 index.html (LinkedIn y WhatsApp).
@@ -130,7 +129,7 @@ Portfolio: https://sebasbel2007.github.io/Portfolio/
 
 ## RESUMEN PROFESIONAL
 Tecnico en Programacion egresado abanderado con el mejor promedio de la Escuela de
-Educacion Secundaria Tecnica N 5 de Berazategui (promedio general 9.17). Certificado
+Educacion Secundaria Tecnica N 5 de Berazategui (mejor promedio). Certificado
 con 200 horas de practicas profesionalizantes, con capacitacion para analizar, disenar,
 desarrollar y mantener programas y componentes de sistemas informaticos. Perfil mixto:
 por un lado soporte tecnico y mantenimiento preventivo y correctivo de PCs, instalacion
@@ -143,7 +142,7 @@ mantenimiento, soporte a usuarios y desarrollo de software institucional.
 ## FORMACION ACADEMICA
 Tecnico en Programacion - Egresado abanderado con el mejor promedio
 Escuela de Educacion Secundaria Tecnica N 5, Berazategui - 2026
-Promedio general: 9.17. Orientacion: Informatica y Construcciones.
+Mejor promedio. Orientacion: Informatica y Construcciones.
 
 Certificado de Practicas Profesionalizantes - 200 horas de duracion
 Tecnicatura en Tecnico en Programacion - Escuela de Educacion Secundaria Tecnica N 5,

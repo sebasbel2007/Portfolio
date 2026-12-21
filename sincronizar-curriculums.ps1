@@ -9,12 +9,12 @@ $cfg  = "$env:APPDATA\rclone\rclone.conf"
 
 New-Item -ItemType Directory -Force -Path $desk | Out-Null
 
-$items = Get-ChildItem -Path $repo -Force
-if ($items.Count -gt 0) {
-    Copy-Item -Path (Join-Path $repo '*') -Destination $desk -Recurse -Force
+$items = Get-ChildItem -Path $repo -Force | Where-Object { $_.Name -notlike '~$*' }
+foreach ($item in $items) {
+    Copy-Item -Path $item.FullName -Destination $desk -Recurse -Force
 }
 
 # copy (no sync) para no borrar archivos que agregues a mano en Drive
-& $rc copy $repo 'gdrive-second:curriculums' --config $cfg
+& $rc copy $repo 'gdrive-second:curriculums' --config $cfg --exclude '~$*'
 
 Write-Output 'OK: repo -> escritorio -> Google Drive'

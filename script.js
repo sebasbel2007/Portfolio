@@ -504,19 +504,29 @@
     }
 
     function stepLightbox(dir) {
-        var cards = visibleCards();
-        if (!cards.length || lightbox.hidden) return;
+        if (lightbox.hidden) return;
+        // Si la imagen abierta es un documento, navegar solo entre diploma y certificado
+        var src = lightboxImg.src;
+        var isDoc = src.indexOf('diploma.jpeg') !== -1 || src.indexOf('certificado.jpeg') !== -1;
+        var cards = isDoc ? docCards : visibleCards();
+        if (!cards.length) return;
         var current = cards.findIndex(function (c) {
-            return c.querySelector('.card-media img') && c.querySelector('.card-media img').src === lightboxImg.src;
+            var img = c.querySelector('.card-media img');
+            return img && img.src === lightboxImg.src;
         });
         var next = cards[(current + dir + cards.length) % cards.length];
         if (next) openLightbox(next);
     }
 
+    // Los documentos academicos se amplian haciendo clic en toda la imagen
+    var docCards = Array.prototype.slice.call(document.querySelectorAll('.study-docs .card'));
+
     document.querySelectorAll('.zoom-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
             var card = btn.closest('.card');
-            if (card) openLightbox(card);
+            if (!card) return;
+            openLightbox(card);
         });
     });
 

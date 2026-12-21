@@ -14,7 +14,7 @@ Los CVs se generan acá y se replican en tres lugares. Archivos actuales:
 
 Todos los CVs incluyen el título de Técnico en Programación, las 200 horas de
 prácticas profesionalizantes y el hecho de ser egresado abanderado con el mejor
-promedio (9.17), además del link al portfolio web.
+promedio, además del link al portfolio web.
 
 Para regenerar los archivos:
 

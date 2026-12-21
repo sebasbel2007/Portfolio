@@ -11,7 +11,7 @@ Sitio estático, sin dependencias ni pasos de build: HTML + CSS + JavaScript.
 - Sidebar de navegación con scrollspy, buscador y filtros por sección.
 - Credenciales de las apps de demostración incluidas en cada tarjeta.
 - CV 2026 en PDF descargable.
-- `curriculums/`: versiones del CV por perfil (ATS), con panorama técnico, certificados y script de sincronización. Egresado abanderado con el mejor promedio (9.17).
+- `curriculums/`: versiones del CV por perfil (ATS), con panorama técnico, certificados y script de sincronización. Egresado abanderado con el mejor promedio.
 - Diseño responsive (escritorio con sidebar fija, móvil con menú lateral), accesible y sin errores de consola.
 
 ## Estructura de secciones
