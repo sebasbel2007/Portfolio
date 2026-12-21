@@ -1,0 +1,101 @@
+SEBASTIAN BELTRAN - PANORAMA DE COMPETENCIAS TÉCNICAS
+Fuente de verdad para armar todos los CVs (actualizado 21/12/2026)
+
+1. IDENTIDAD Y CONTACTO
+Nombre completo: Sebastian Beltran (Beltran Bedoya, Sebastian)
+DNI: 96.409.477
+Celular: 11 5049-8432
+WhatsApp: +54 9 11 3643-3699
+Correo: sebastianbeltranbedoya@gmail.com
+LinkedIn: https://www.linkedin.com/in/sebastian-beltran-44b551401/
+GitHub: https://github.com/sebasbel2007
+Portfolio: https://sebasbel2007.github.io/Portfolio/
+Ubicación: Marítimo, Berazategui - Buenos Aires, Argentina
+
+2. FORMACIÓN TÉCNICA ARGENTINA
+Título: Técnico en Programación
+Escuela: Escuela de Educación Secundaria Técnica N 5 (E.E.S.T. N 5), Berazategui,
+Provincia de Buenos Aires
+Estado: Egresado abanderado con el mejor promedio
+Promedio general: 9.17
+Orientación según membrete institucional: Informática y Construcciones
+Certificado: Prácticas profesionalizantes de 200 horas de duración, correspondiente
+a la tecnicatura en Técnico en Programación.
+
+3. LO QUE ACREDITA EXACTAMENTE EL CERTIFICADO (texto literal)
+"El Técnico en Programación está capacitado para analizar, diseñar, desarrollar y
+mantener programas y componentes de sistemas informáticos. Puede interpretar
+requerimientos, planificar soluciones, escribir y verificar código, detectar y
+corregir errores, documentar sus desarrollos y adaptar los programas a nuevas
+necesidades. Está preparado para trabajar en equipos de desarrollo de software en
+proyectos tecnológicos y desempeñarse en empresas, instituciones o emprendimientos
+propios vinculados al desarrollo de sistemas y aplicaciones."
+Nota: el original dice "plantificar soluciones"; se normaliza a "planificar".
+
+4. SOPORTE IT Y MANTENIMIENTO (perfil que solicita Sanatorio Modelo)
+- Mantenimiento preventivo y correctivo de equipos informáticos y componentes.
+- Diagnóstico y resolución de fallas de hardware y software.
+- Instalación y configuración de sistemas operativos Windows.
+- Instalación, actualización y configuración de software y aplicaciones.
+- Respaldo y recuperacion básica de información.
+- Atención y soporte técnico a usuarios de primer nivel, con comunicación clara.
+- Control de insumos informáticos y orden del puesto de trabajo.
+- Mantenimiento y adaptación de sistemas de gestión ya existentes (turnos, stock,
+  gestión de cursos, gestión de oficinas, historias clínicas: ver proyectos).
+- Trabajo bajo presión y en turnos rotativos (experiencia en kiosco 24 hs).
+
+5. DESARROLLO DE SOFTWARE Y DATOS
+Backend: PHP, MySQL, Python, Node.js (JavaScript), APIs REST.
+Frontend: HTML5, CSS3, JavaScript.
+Bases de datos: diseño de esquemas, consultas SQL, integridad de datos,
+optimización de consultas.
+Cloud y despliegue: Render, Netlify, GitHub Pages, Firebase, Supabase.
+Control de versiones: Git y GitHub (14 repositorios públicos).
+Seguridad: autenticación, roles y credenciales en aplicaciones de demostración.
+Electrónica y hardware: Arduino Mega, sensores e integración hardware-software;
+4 proyectos de gran escala que integran hardware y software.
+
+6. PROYECTOS (15 en producción)
+Con servidor (Render): Rotiseria QR, Plataforma de Cursos SyM (mas diagrama de
+casos de uso), Proyecto Natación SMI (mas lista de materiales), S.A.D - Sistema
+Para Oficinas (proyecto final, repositorio privado por datos sensibles).
+Estáticos: Firebase Notas, Nexo Destinos (reserva de vuelos, Netlify), Sistema
+Jefa Preceptora (mas manual de uso).
+Personales: App Meditar, Juego Matias, Museo (Le Louvre), Voley, Sistema de
+Vuelos (Python).
+Todos con aplicacion en vivo y repositorio publico, salvo S.A.D.
+
+7. EXPERIENCIA LABORAL (transferible al puesto de sanatorio)
+Freelancer - Diseño de piezas publicitarias (2025): trato directo con clientes y
+adaptación de diseños a necesidades comerciales.
+Dulce Porción - Pastelería artesanal, Berazategui (2025): atención personalizada,
+toma de pedidos, organización de la producción, control de insumos, ventas y
+entregas.
+Maxikiosko TOMMY - Cadena de kioscos 24 hs, CABA (2024): atención en mostrador en
+turnos rotativos, manejo de caja, reposición de mercadería, control de stock y
+mantenimiento del orden del local.
+
+8. HABILIDADES Y ACTITUD
+Enfoque en la lógica pura, la estructuracion de algoritmos y la integridad de los
+datos.Precisión técnica: prefiere optimizar una consulta SQL o estructurar una
+jerarquía de clases antes que trabajar en interfaces visuales.Mas de 3 años de
+formación constante en programación y electrónica.Control de hardware (Arduino
+Mega), lógica de backend (PHP/Python/MySQL), UI/UX y storytelling técnico,
+colaboracion y sinergia, gestión bajo presión, adaptabilidad excelente.
+
+9. PALABRAS CLAVE PARA FILTROS ATS
+Español: técnico en programación, soporte técnico, soporte IT, mantenimiento de PCs,
+mantenimiento preventivo, mantenimiento correctivo, instalación de Windows,
+instalación de software, resolución de fallas, hardware, software, bases de datos,
+MySQL, PHP, Python, JavaScript, Node.js, HTML5, CSS3, Git, GitHub, Firebase,
+Supabase, APIs REST, sistemas de gestión, atención al cliente, turnos rotativos,
+trabajo en equipo, abanderado, mejor promedio.
+English: IT support, desktop support, technical maintenance, Windows installation,
+troubleshooting, hardware, software installation, database, PHP, MySQL, Python,
+JavaScript, Node.js, Git, REST API, customer service, teamwork.
+
+10. FUENTES DE LOS DATOS
+CV_Sebastian_Beltran_2026.pdf (contacto, experiencia, promedio 9.17 y abanderado),
+diploma.jpeg (título de Técnico en Programación), certificado.jpeg (200 horas y
+capacidades), aa.txt (enfoque y habilidades), links.txt y README.md (proyectos),
+index.html (LinkedIn y WhatsApp).
