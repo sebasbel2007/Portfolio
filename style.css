@@ -517,6 +517,23 @@ button { font-family: inherit; }
     color: #fff;
 }
 .media-tag i { color: var(--accent); }
+
+/* Retrato del hero: la foto manda, el badge se apoya sobre una cinta sutil */
+.media-frame--photo { border-radius: 22px; }
+.media-frame--photo img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% 18%;
+}
+.media-frame--photo::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 38%;
+    background: linear-gradient(to top, rgba(8, 10, 12, 0.8), transparent);
+    pointer-events: none;
+}
+.media-frame--photo .media-tag { z-index: 1; }
 .hero-media figcaption {
     margin-top: 13px;
     font-size: 0.84rem;
@@ -1501,7 +1518,8 @@ button { font-family: inherit; }
 
 @media (max-width: 940px) {
     .hero-grid { grid-template-columns: 1fr; }
-    .hero-media { max-width: 640px; }
+    .hero-media { max-width: 420px; margin-inline: auto; }
+    .media-frame--photo .media-tag { font-size: 0.7rem; }
     .about-intro { grid-template-columns: 1fr; }
     .about-cols { grid-template-columns: 1fr; }
     .timeline { grid-template-columns: 1fr; gap: 0; }
