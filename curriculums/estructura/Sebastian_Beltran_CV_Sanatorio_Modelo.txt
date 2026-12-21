@@ -1,0 +1,32 @@
+SEBASTIAN BELTRAN
+Técnico en Programación | Soporte IT y Mantenimiento de Sistemas
+Celular: 11 5049-8432  |  sebastianbeltranbedoya@gmail.com  |  Berazategui, Buenos Aires
+LinkedIn: linkedin.com/in/sebastian-beltran-44b551401  |  Portfolio: sebasbel2007.github.io/Portfolio
+
+## PERFIL
+Técnico en Programación egresado abanderado con el mejor promedio, con 200 horas de prácticas profesionalizantes certificadas. Perfil mixto: soporte y mantenimiento de PCs (Windows, software, hardware y resolución de fallas) y desarrollo de sistemas de gestión con PHP, MySQL, Python y JavaScript. Disponibilidad para integrarse al área de informática del sanatorio.
+
+## FORMACIÓN
+Técnico en Programación — Escuela de Educación Secundaria Técnica N° 5, Berazategui — 2026
+Egresado abanderado con el mejor promedio.
+Certificado de Prácticas Profesionalizantes — 200 horas: análisis, diseño, desarrollo y mantenimiento de sistemas informáticos; interpretación de requerimientos, escritura y verificación de código, detección y corrección de errores, documentación y adaptación de software.
+
+## EXPERIENCIA
+Freelancer — Diseño de piezas publicitarias (2025)
+- Diseño de flyers para redes sociales y trato directo con clientes.
+Dulce Porción — Atención al cliente y producción (2025)
+- Toma de pedidos, control de insumos, ventas y entregas.
+Maxikiosko TOMMY — Atención al cliente (2024)
+- Manejo de caja, reposición y control de stock en turnos rotativos.
+
+## HABILIDADES
+- Soporte y mantenimiento: mantenimiento preventivo y correctivo de PCs, instalación y configuración de Windows, instalación de software, diagnóstico de fallas de hardware y software, respaldo de información y atención a usuarios.
+- Desarrollo: PHP, MySQL, Python, JavaScript, Node.js, HTML5, CSS3, APIs REST, Git, GitHub, Firebase y Supabase.
+- Datos y hardware: consultas SQL, integridad de datos, Arduino Mega y sensores.
+
+## PROYECTOS
+15 proyectos en producción, 14 con repositorio público: S.A.D (sistema de oficinas), Plataforma de Cursos, Proyecto Natación SMI, Sistema Jefa Preceptora y Rotiseria QR.
+Demostraciones en vivo: https://sebasbel2007.github.io/Portfolio/
+
+## PALABRAS CLAVE
+Soporte IT, mantenimiento de PCs, Windows, resolución de fallas, hardware y software, PHP, MySQL, Python, JavaScript, Git, APIs REST, atención al cliente, trabajo en equipo.

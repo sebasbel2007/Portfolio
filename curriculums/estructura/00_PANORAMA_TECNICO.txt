@@ -1,0 +1,45 @@
+SEBASTIAN BELTRAN - PANORAMA DE COMPETENCIAS TECNICAS
+Fuente de verdad para armar los CVs
+
+1. IDENTIDAD
+Nombre: Sebastian Beltran (Beltran Bedoya, Sebastian)
+DNI: 96.409.477
+Celular: 11 5049-8432 | WhatsApp: +54 9 11 3643-3699
+Correo: sebastianbeltranbedoya@gmail.com
+LinkedIn: linkedin.com/in/sebastian-beltran-44b551401
+GitHub: github.com/sebasbel2007 | Portfolio: sebasbel2007.github.io/Portfolio
+Ubicación: Marítimo, Berazategui - Buenos Aires, Argentina
+
+2. FORMACION
+Título: Técnico en Programación
+Escuela: Escuela de Educación Secundaria Técnica N° 5, Berazategui (Provincia de Buenos Aires)
+Estado: egresado abanderado con el mejor promedio
+Certificado: 200 horas de prácticas profesionalizantes correspondientes a la tecnicatura en Técnico en Programación.
+
+3. CAPACIDADES QUE ACREDITA EL CERTIFICADO (texto literal)
+El Técnico en Programación está capacitado para analizar, diseñar, desarrollar y mantener programas y componentes de sistemas informáticos. Puede interpretar requerimientos, planificar soluciones, escribir y verificar código, detectar y corregir errores, documentar sus desarrollos y adaptar los programas a nuevas necesidades. Está preparado para trabajar en equipos de desarrollo de software en proyectos tecnológicos y desempeñarse en empresas, instituciones o emprendimientos propios vinculados al desarrollo de sistemas y aplicaciones.
+
+4. SOPORTE Y MANTENIMIENTO
+Mantenimiento preventivo y correctivo de PCs y componentes; instalación y configuración de Windows; instalación y actualización de software; diagnóstico y resolución de fallas de hardware y software; respaldo de información; soporte a usuarios de primer nivel; control de insumos informáticos; adaptación de sistemas de gestión existentes; trabajo en turnos rotativos y bajo presión.
+
+5. DESARROLLO Y DATOS
+Backend: PHP, MySQL, Python, Node.js, JavaScript, APIs REST.
+Frontend: HTML5, CSS3, JavaScript.
+Bases de datos: diseño de esquemas, consultas SQL, integridad y optimización.
+Cloud: Render, Netlify, GitHub Pages, Firebase, Supabase.
+Control de versiones: Git y GitHub (14 repositorios públicos).
+Hardware: Arduino Mega, sensores e integración hardware-software.
+
+6. PROYECTOS
+15 proyectos en producción: Rotiseria QR, Plataforma de Cursos SyM, Proyecto Natación SMI, S.A.D (Sistema Para Oficinas), Firebase Notas, Nexo Destinos, Sistema Jefa Preceptora, App Meditar, Juego Matias, Le Louvre, Voley y Sistema de Vuelos (Python).
+
+7. EXPERIENCIA LABORAL
+Freelancer - Diseño de piezas publicitarias (2025).
+Dulce Porción - Pastelería artesanal, Berazategui (2025): atención al cliente, producción, control de insumos y ventas.
+Maxikiosko TOMMY - Cadena de kioscos 24 hs, CABA (2024): atención en mostrador, caja, reposición y control de stock.
+
+8. HABILIDADES PERSONALES
+Responsable, buena comunicación, predisposición al trabajo en equipo, rápida capacidad de aprendizaje, orientación al cumplimiento de tareas, gestión bajo presión y adaptabilidad.
+
+9. FUENTES
+CV 2026 en PDF, diploma.jpeg, certificado.jpeg, links.txt, aa.txt, README.md e index.html.
